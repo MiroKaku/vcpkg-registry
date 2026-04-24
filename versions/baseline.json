@@ -1,0 +1,8 @@
+{
+  "default": {
+    "veil": {
+      "baseline": "1.7.0",
+      "port-version": 0
+    }
+  }
+}
