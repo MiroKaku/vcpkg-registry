@@ -1,0 +1,7 @@
+{
+  "name": "veil",
+  "version": "1.7.0",
+  "description": "Windows native API header library providing declarations for undocumented NT kernel and user-mode APIs.",
+  "homepage": "https://github.com/MiroKaku/Musa.Veil",
+  "license": "MIT"
+}

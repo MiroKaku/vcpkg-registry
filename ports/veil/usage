@@ -1,0 +1,4 @@
+veil is header-only. To use it in a CMake project:
+
+    find_path(VEIL_INCLUDE_DIRS "Veil.h")
+    target_include_directories(main PRIVATE ${VEIL_INCLUDE_DIRS})
